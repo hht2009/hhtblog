@@ -1,0 +1,44 @@
+{
+  "name": "hhtblog",
+  "description": "一个简洁、强大、零外部依赖的 Markdown 博客系统",
+  "author": "hhtblog 作者",
+  "bio": "记录技术、生活与思考。用 Markdown 写作，让内容回归本身。",
+  "avatar": "",
+  "nav": [
+    {
+      "label": "首页",
+      "href": "/"
+    },
+    {
+      "label": "分类",
+      "href": "/categories"
+    },
+    {
+      "label": "标签",
+      "href": "/tags"
+    },
+    {
+      "label": "归档",
+      "href": "/archive"
+    },
+    {
+      "label": "关于",
+      "href": "/about"
+    }
+  ],
+  "social": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com"
+    },
+    {
+      "label": "RSS",
+      "href": "/rss.xml"
+    }
+  ],
+  "footer": "© 2026 hhtblog · 用 Markdown 书写，用心记录",
+  "icp": "",
+  "icpLink": "",
+  "policeRecord": "",
+  "policeLink": ""
+}
